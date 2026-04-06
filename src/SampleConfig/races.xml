@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Races>
+  <Race name="Human" namesFile="names-common.xml" gendersFile="genders-common.xml" featuresFile="features-common.xml" ageMin="18" ageMax="80" />
+  <Race name="Dwarf" namesFile="names-dwarf.xml" gendersFile="genders-common.xml" featuresFile="features-common.xml" ageMin="50" ageMax="350" />
+  <Race name="Elf" namesFile="names-elf.xml" gendersFile="genders-common.xml" featuresFile="features-common.xml" ageMin="50" ageMax="350" />
+  <Race name="Half-Elf" namesFile="names-common.xml" gendersFile="genders-common.xml" featuresFile="features-common.xml" ageMin="50" ageMax="350" />
+  <Race name="Half-Orc" namesFile="names-common.xml" gendersFile="genders-common.xml" featuresFile="features-common.xml" ageMin="50" ageMax="350" />
+  <Race name="Gnome" namesFile="names-gnome.xml" gendersFile="genders-common.xml" featuresFile="features-common.xml" ageMin="50" ageMax="350" />
+</Races>

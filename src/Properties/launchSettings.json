@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DdWidget (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "DdWidget (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

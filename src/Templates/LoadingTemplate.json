@@ -1,0 +1,15 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.6",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Rolling up an NPC...",
+      "isSubtle": true,
+      "wrap": true,
+      "height": "stretch",
+      "horizontalAlignment": "Center"
+    }
+  ]
+}

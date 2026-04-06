@@ -1,0 +1,54 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.6",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "**Name:** ${name}",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "**Race:** ${race}",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "**Gender:** ${gender}",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "**Age:** ${age}",
+      "wrap": true,
+      "$when": "${$host.widgetSize != \"small\"}"
+    },
+    {
+      "type": "TextBlock",
+      "text": "**Feature:** ${feature}",
+      "wrap": true,
+      "$when": "${$host.widgetSize != \"small\"}"
+    },
+    {
+      "type": "TextBlock",
+      "text": "**Stats:** STR ${str} · DEX ${dex} · CON ${con} · INT ${intScore} · WIS ${wis} · CHA ${cha}",
+      "wrap": true,
+      "$when": "${$host.widgetSize != \"small\"}"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Execute",
+      "title": "Refresh",
+      "verb": "refresh",
+      "$when": "${$host.widgetSize != \"small\"}"
+    },
+    {
+      "type": "Action.Execute",
+      "title": "Copy",
+      "verb": "copy",
+      "$when": "${$host.widgetSize != \"small\"}"
+    }
+  ]
+}

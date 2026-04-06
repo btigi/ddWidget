@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <AppxPackageSigningEnabled>true</AppxPackageSigningEnabled>
+    <PackageCertificateThumbprint>9E642519C8DC840EDBB77622A86F54E15217C69D</PackageCertificateThumbprint>
+  </PropertyGroup>
+</Project>
